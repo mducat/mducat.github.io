@@ -6823,7 +6823,7 @@ var GLFW = {
                 switch (value) {
                     case 212993: {
                         win.inputModes[mode] = value;
-                        Module["canvas"].removeEventListener("click", GLFW.onClickRequestPointerLock, true);
+                        // Module["canvas"].removeEventListener("click", GLFW.onClickRequestPointerLock, true);
                         Module["canvas"].exitPointerLock();
                         break
                     }
@@ -8226,4 +8226,9 @@ if (Module["preInit"]) {
 }
 var shouldRunNow = true;
 if (Module["noInitialRun"]) shouldRunNow = false;
-run();
+
+if (window.innerWidth < 800) {
+    document.getElementById("canvas").remove();
+} else {
+    run();
+}

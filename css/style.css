@@ -752,14 +752,14 @@ p, span{
     }
 }
 
-@media (min-width: 800px) {
+@media (min-width: 900px) {
     .contain {
         padding-right: 20%;
         padding-left: 20%;
     }
 }
 
-@media (min-width: 800px) {
+@media (min-width: 900px) {
     .nav-pad {
         padding-right: 20%;
         padding-left: 20%;
