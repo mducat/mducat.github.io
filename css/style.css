@@ -752,22 +752,55 @@ p, span{
     }
 }
 
-@media (min-width: 1200px) {
+@media (min-width: 800px) {
     .contain {
         padding-right: 20%;
         padding-left: 20%;
     }
 }
 
+@media (min-width: 800px) {
+    .nav-pad {
+        padding-right: 20%;
+        padding-left: 20%;
+    }
+}
 
 
-.top-padding {
-    padding-top: 10%;
+@media (min-width: 100px) {
+    .top-padding {
+        padding-top: 20%;
+    }
+}
+
+@media (min-width: 800px) {
+    .top-padding {
+        padding-top: 10%;
+    }
 }
 
 .top-padding-small {
     padding-top: 5%;
 }
+
+@media (min-width: 100px) {
+    .max-height {
+        height: 6em;
+    }
+}
+
+@media (min-width: 1000px) {
+    .max-height {
+        height: 5.4em;
+    }
+}
+
+@media (min-width: 1800px) {
+    .max-height {
+        height: 4.4em;
+    }
+}
+
 
 .selected {
     color: var(--accent);

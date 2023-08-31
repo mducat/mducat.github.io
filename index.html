@@ -8,6 +8,8 @@
 
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
 
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
 
     <link rel="stylesheet" href="css/flaticon.css">
@@ -24,11 +26,10 @@
 <body>
 
 
-<nav class="navbar navbar-default navbar-fixed-top navbar-inverse">
+<nav class="navbar nav-pad navbar-default navbar-fixed-top navbar-inverse">
     <div class="container-fluid">
-        <!-- Brand and toggle get grouped for better mobile display -->
         <div class="navbar-header">
-            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target=".navHeaderCollapse">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-expand">
                 <span class="sr-only">Toggle navigation</span>
                 <span class="icon-bar"></span>
                 <span class="icon-bar"></span>
@@ -37,8 +38,7 @@
             <a class="navbar-brand hover-underline-animation" href="#home"> <img src="images/logo.png" alt="Logo" class="logo"></a>
         </div>
 
-        <!-- Collect the nav links, forms, and other content for toggling -->
-        <div class="navbar-collapse collapse navHeaderCollapse" id="navbar-expand">
+        <div class="navbar-collapse collapse" id="navbar-expand">
             <ul class="nav navbar-nav navbar-right">
                 <li class="hover-underline-animation hover-active"><a href="#home">Home</a></li>
                 <li class="hover-underline-animation"><a href="#about">About</a></li>
@@ -60,61 +60,46 @@
         <div class=emscripten><progress hidden id=progress max=100 value=0></progress></div>
     </div>
 
-    <!--<nav class="navbar collapse navbar-collapse navbar-fixed-top contain navbar-inverse">
-        <div class="container-fluid">
-            <div class="navbar-header">
-                <a class="navbar-brand hover-underline-animation" href="#home"> <img src="images/logo.png" alt="Logo" class="logo"></a>
-            </div>
-            <ul class="nav navbar-nav navbar-right">
-                <li class="hover-underline-animation hover-active"><a href="#home">Home</a></li>
-                <li class="hover-underline-animation"><a href="#about">About</a></li>
-                <li class="hover-underline-animation"><a href="#resume">Resume</a></li>
-                <li class="hover-underline-animation"><a href="#services">Services</a></li>
-                <li class="hover-underline-animation"><a href="#skills">Skills</a></li>
-                <li class="hover-underline-animation"><a href="#projects">Projects</a></li>
-                <li class="hover-underline-animation"><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>-->
-
-
     <span id="home" class="anchor"></span>
-    <section id="section-home" class="top-padding margin-sm content">
+    <section id="section-home" class="top-padding down-padding margin-sm content">
 
         <div class="row">
             <div class="col-sm-6">
                 <span class="med-text"><span class="primary-color">Hey</span>!</span>
                 <div class="big-text">
-                    <p>I'm <span class="accent">Mathias Ducatillon</span>, a <div id="auto"></div></p>
+                    <p class="max-height">I'm <span class="accent">Mathias Ducatillon</span>, a <span id="auto"></span></p>
+                </div>
+                <div class="big-text absolute-down">
                     <a href="#contact" class="btn primary-bg">Hire me</a>
                     <a href="#about" class="btn secondary-bg">Who am I</a>
-                </div>
 
-                <div class="contact-section">
+                    <div class="contact-section">
 
-                    <div id="links" class="row d-flex contact-info mb-5">
+                        <div id="links" class="row d-flex contact-info mb-5">
 
-                        <div class="col-md-3 col-lg-3 d-flex ftco-animate">
-                            <div class="box text-center">
-                                <a class="no-dec dynamic" href="https://www.linkedin.com/in/mducat/">
-                                    <div class="icon-small d-flex align-items-center justify-content-center">
-                                        <span class="icon-linkedin-square"></span>
-                                    </div>
-                                </a>
+                            <div class="col-md-3 col-lg-3 d-flex ftco-animate">
+                                <div class="box text-center">
+                                    <a class="no-dec dynamic" href="https://www.linkedin.com/in/mducat/">
+                                        <div class="icon-small d-flex align-items-center justify-content-center">
+                                            <span class="icon-linkedin-square"></span>
+                                        </div>
+                                    </a>
+                                </div>
                             </div>
-                        </div>
 
-                        <div class="col-md-3 col-lg-3 d-flex ftco-animate">
-                            <div class="align-self-stretch box text-center">
-                                <a class="no-dec dynamic" href="https://github.com/mducat">
-                                    <div class="icon-small d-flex align-items-center justify-content-center">
-                                        <span class="icon-github-square"></span>
-                                    </div>
-                                </a>
+                            <div class="col-md-3 col-lg-3 d-flex ftco-animate">
+                                <div class="align-self-stretch box text-center">
+                                    <a class="no-dec dynamic" href="https://github.com/mducat">
+                                        <div class="icon-small d-flex align-items-center justify-content-center">
+                                            <span class="icon-github-square"></span>
+                                        </div>
+                                    </a>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
+
             </div>
             <div id="anim-container" class="col-sm-6">
                 <canvas class="anim" id=canvas oncontextmenu=event.preventDefault() tabindex=-1></canvas>
@@ -658,47 +643,43 @@
 </section>
 
 <footer>
-    <div class="row">
-        <div class="col-md-12">
-            <div class="footer">
-                <div class="container">
-                    <div class="clearfix">
-                        <div class="footer-logo"><a href="#"><img class="logo" src="images/logo.png" />Mathias Ducatillon</a></div>
-                        <dl class="footer-nav">
+    <div class="footer">
+        <div class="container">
+            <div class="clearfix">
+                <div class="footer-logo"><a href="#"><img class="logo" src="images/logo.png" />Mathias Ducatillon</a></div>
+                <dl class="footer-nav">
 
-                            <dt class="nav-title">PORTFOLIO</dt>
-                            <dd class="nav-item"><a href="#resume">Resume</a></dd>
-                            <dd class="nav-item"><a href="#services">Services</a></dd>
-                            <dd class="nav-item"><a href="#skills">Skills</a></dd>
-                            <dd class="nav-item"><a href="#projects">Projects</a></dd>
-                        </dl>
-                        <dl class="footer-nav">
-                            <dt class="nav-title">SERVICES</dt>
-                            <dd class="nav-item"><a href="#services">Web Development</a></dd>
-                            <dd class="nav-item"><a href="#services">Software</a></dd>
-                            <dd class="nav-item"><a href="#services">AppDev</a></dd>
-                            <dd class="nav-item"><a href="#services">System Dev</a></dd>
-                            <dd class="nav-item"><a href="#services">Cybersecurity testing</a></dd>
-                            <dd class="nav-item"><a href="#services">Data Science</a></dd>
-                        </dl>
-                        <dl class="footer-nav">
-                            <dt class="nav-title">PROJECTS</dt>
-                            <dd class="nav-item"><a href="#projects">Q82 Capital</a></dd>
-                            <dd class="nav-item"><a href="#projects">Cleverdoc.io</a></dd>
-                            <dd class="nav-item"><a href="#projects">Ataton</a></dd>
-                            <dd class="nav-item"><a href="#projects">OS S</a></dd>
-                            <dd class="nav-item"><a href="#projects">Music Box</a></dd>
-                            <dd class="nav-item"><a href="#projects">Thalasshome Backend</a></dd>
-                        </dl>
-                        <dl class="footer-nav">
-                            <dt class="nav-title">CONTACT</dt>
-                            <dd class="nav-item"><a href="#about">Basic Info</a></dd>
-                            <dd class="nav-item"><a href="#contact">Conctact Form</a></dd>
-                        </dl>
-                    </div>
-                    <div class="footer-copyright text-center">Copyright &copy; 2023 All rights reserved.</div>
-                </div>
+                    <dt class="nav-title">PORTFOLIO</dt>
+                    <dd class="nav-item"><a href="#resume">Resume</a></dd>
+                    <dd class="nav-item"><a href="#services">Services</a></dd>
+                    <dd class="nav-item"><a href="#skills">Skills</a></dd>
+                    <dd class="nav-item"><a href="#projects">Projects</a></dd>
+                </dl>
+                <dl class="footer-nav">
+                    <dt class="nav-title">SERVICES</dt>
+                    <dd class="nav-item"><a href="#services">Web Development</a></dd>
+                    <dd class="nav-item"><a href="#services">Software</a></dd>
+                    <dd class="nav-item"><a href="#services">AppDev</a></dd>
+                    <dd class="nav-item"><a href="#services">System Dev</a></dd>
+                    <dd class="nav-item"><a href="#services">Cybersecurity testing</a></dd>
+                    <dd class="nav-item"><a href="#services">Data Science</a></dd>
+                </dl>
+                <dl class="footer-nav">
+                    <dt class="nav-title">PROJECTS</dt>
+                    <dd class="nav-item"><a href="#projects">Q82 Capital</a></dd>
+                    <dd class="nav-item"><a href="#projects">Cleverdoc.io</a></dd>
+                    <dd class="nav-item"><a href="#projects">Ataton</a></dd>
+                    <dd class="nav-item"><a href="#projects">OS S</a></dd>
+                    <dd class="nav-item"><a href="#projects">Music Box</a></dd>
+                    <dd class="nav-item"><a href="#projects">Thalasshome Backend</a></dd>
+                </dl>
+                <dl class="footer-nav">
+                    <dt class="nav-title">CONTACT</dt>
+                    <dd class="nav-item"><a href="#about">Basic Info</a></dd>
+                    <dd class="nav-item"><a href="#contact">Conctact Form</a></dd>
+                </dl>
             </div>
+            <div class="footer-copyright text-center">Copyright &copy; 2023 All rights reserved.</div>
         </div>
     </div>
 </footer>
@@ -785,10 +766,12 @@
 
 <script>
 
+    let viewFactor = window.innerWidth < 800 ? 0.2 : 0.5;
+
     ScrollReveal().reveal('section', {
         distance: '50%',
         origin: 'bottom',
-        viewFactor: 0.5
+        viewFactor: viewFactor
     });
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {

@@ -7054,9 +7054,9 @@ function _glfwInit() {
     GLFW.active = null;
     GLFW.scale = _emscripten_get_device_pixel_ratio();
 
-    Module["canvas"].addEventListener("wheel", GLFW.onMouseWheel, true);
+    /*Module["canvas"].addEventListener("wheel", GLFW.onMouseWheel, true);
 
-    /*window.addEventListener("gamepadconnected", GLFW.onGamepadConnected, true);
+    window.addEventListener("gamepadconnected", GLFW.onGamepadConnected, true);
     window.addEventListener("gamepaddisconnected", GLFW.onGamepadDisconnected, true);
     window.addEventListener("keydown", GLFW.onKeydown, true);
     window.addEventListener("keypress", GLFW.onKeyPress, true);
