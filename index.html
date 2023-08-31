@@ -1,23 +1,807 @@
 <!DOCTYPE html>
-<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    
-    <meta name="robots" content="noindex,nofollow">
-    <link href="style.css" rel="stylesheet">
-    <link href="https://mducat.github.io/favicon.png" rel="icon">
-    <script src="jquery.min.js.téléchargement"></script>
-    <script src="main.js.téléchargement"></script>
-    <title>Mathias Ducatillon</title>
-  </head>
-  <body>
-    <div id="main">
-      <div class="crop">
-        <img id="pic" src="picture.jpg" class="rounded">
-      </div>
-      <div id="projects">
-      </div>
-      <h1>Currently under reconstruction !</h1>
-    </div>
-  
-  <script src="script.js"></script>
+<html lang="en">
+<head>
+    <title>Mathias Ducatillon - Portfolio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
 
-</body></html>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+</head>
+
+
+<body>
+
+<div id="main" class="contain">
+
+    <div id=header style="visibility: hidden; height: 0px;">
+        <div class=spinner id=spinner></div>
+        <div class=emscripten id=status>Downloading...</div>
+        <div class=emscripten><progress hidden id=progress max=100 value=0></progress></div>
+    </div>
+
+    <nav class="navbar navbar-fixed-top contain navbar-inverse">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <a class="navbar-brand hover-underline-animation" href="#home"> <img src="images/logo.png" alt="Logo" class="logo"></a>
+            </div>
+            <ul class="nav navbar-nav navbar-right">
+                <li class="hover-underline-animation hover-active"><a href="#home">Home</a></li>
+                <li class="hover-underline-animation"><a href="#about">About</a></li>
+                <li class="hover-underline-animation"><a href="#resume">Resume</a></li>
+                <li class="hover-underline-animation"><a href="#services">Services</a></li>
+                <li class="hover-underline-animation"><a href="#skills">Skills</a></li>
+                <li class="hover-underline-animation"><a href="#projects">Projects</a></li>
+                <li class="hover-underline-animation"><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <span id="home" class="anchor"></span>
+    <section id="section-home" class="top-padding margin-sm content">
+
+        <div class="row">
+            <div class="col-sm-6">
+                <span class="med-text"><span class="primary-color">Hey</span>!</span>
+                <div class="big-text">
+                    <p>I'm <span class="accent">Mathias Ducatillon</span>, a <div id="auto"></div></p>
+                    <a href="#contact" class="btn primary-bg">Hire me</a>
+                    <a href="#about" class="btn secondary-bg">Who am I</a>
+                </div>
+
+                <div class="contact-section">
+
+                    <div id="links" class="row d-flex contact-info mb-5">
+
+                        <div class="col-md-3 col-lg-3 d-flex ftco-animate">
+                            <div class="box text-center">
+                                <a class="no-dec dynamic" href="https://www.linkedin.com/in/mducat/">
+                                    <div class="icon-small d-flex align-items-center justify-content-center">
+                                        <span class="icon-linkedin-square"></span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3 col-lg-3 d-flex ftco-animate">
+                            <div class="align-self-stretch box text-center">
+                                <a class="no-dec dynamic" href="https://github.com/mducat">
+                                    <div class="icon-small d-flex align-items-center justify-content-center">
+                                        <span class="icon-github-square"></span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="anim-container" class="col-sm-6">
+                <canvas class="anim" id=canvas oncontextmenu=event.preventDefault() tabindex=-1></canvas>
+            </div>
+        </div>
+
+    </section>
+
+    <span id="about" class="anchor"></span>
+    <section id="about-section" class="content">
+
+        <div class="row">
+            <div class="col-sm-6">
+                <img src="images/photo.jpg" alt="photo" class="main-photo">
+            </div>
+            <div class="col-sm-6">
+                <div class="row justify-content-start pb-3">
+                    <div class="col-md-12 heading-section ftco-animate">
+                        <h1 class="secondary-color">About me</h1>
+                        <p>Hello there! Let me present myself. From the age of 12, I found myself drawn to the world of Computers, and that spark has fueled my path ever since. Through the years, I've honed my skills in diverse areas of science (not just computer!) and cultivated a unique perspective that merges influences and interdisciplinary approaches to create something truly special.
+                            <br>
+                            <br>
+
+                            What truly sets me apart is my unwavering belief in the power of innovation and collaboration. Whether it's crafting an entire operating system, or delving into the intricacies of the human brain, I pour my energy into not just meeting expectations, but exceeding them.
+                            <br>
+                            <br>
+
+                            Collaboration is at the heart of my process. I thrive in diverse teams where ideas flow freely and boundaries are meant to be pushed. Through open dialogue and a shared passion for excellence, I've had the privilege of contributing to Fintech and Healthcare projects. It's these collaborations that remind me of the endless possibilities that arise when brilliant minds unite.</p>
+                    </div>
+                </div>
+                <div class="counter-wrap ftco-animate d-flex mt-md-3">
+                    <div class="text">
+                        <p><a href="static/cv.pdf" download="cv.pdf" class="btn btn-primary py-3 px-3">Download CV</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <span id="resume" class="anchor"></span>
+    <section id="resume-section" class="">
+        <!--<div class="container">
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="resume-wrap ftco-animate">
+                        <span class="date">2014-2015</span>
+                        <h2>Master Degree of Design</h2>
+                        <span class="position">Cambridge University</span>
+                        <p class="mt-4">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    </div>
+                    <div class="resume-wrap ftco-animate">
+                        <span class="date">2014-2015</span>
+                        <h2>Bachelor's Degree of C.A</h2>
+                        <span class="position">Cambridge University</span>
+                        <p class="mt-4">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    </div>
+                    <div class="resume-wrap ftco-animate">
+                        <span class="date">2014-2015</span>
+                        <h2>Diploma in Computer</h2>
+                        <span class="position">Cambridge University</span>
+                        <p class="mt-4">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="resume-wrap ftco-animate">
+                        <span class="date">2014-2015</span>
+                        <h2>Art &amp; Creative Director</h2>
+                        <span class="position">Cambridge University</span>
+                        <p class="mt-4">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    </div>
+                    <div class="resume-wrap ftco-animate">
+                        <span class="date">2014-2015</span>
+                        <h2>Wordpress Developer</h2>
+                        <span class="position">Cambridge University</span>
+                        <p class="mt-4">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    </div>
+                    <div class="resume-wrap ftco-animate">
+                        <span class="date">2017-2018</span>
+                        <h2>UI/UX Designer</h2>
+                        <span class="position">Cambridge University</span>
+                        <p class="mt-4">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>-->
+
+
+        <div class="resume">
+            <div class=" justify-content-center pb-5 heading-section text-center">
+                <h1 class="big big-2">Resume</h1>
+                <!--<h2 class="mb-4">Resume</h2>-->
+
+                <div class="col-md-10 ftco-animate" style="width: 100%;">
+                    <p class="heading">Catalyzing Innovation Through Technology Expertise.</p>
+                </div>
+            </div>
+            <div class="">
+                <div class="col-md-12">
+                    <div class="timeline">
+                        <dl>
+                            <!--<dt>2019</dt>-->
+                            <dd class="pos-right clearfix">
+                                <div class="circ"></div>
+                                <div class="time">2019</div>
+                                <div class="events">
+                                    <div class="pull-left">
+                                        <img src="images/epitech.png" alt="Epitech" class="timeline-logo">
+                                    </div>
+                                    <div class="events-body ">
+                                        <h4 class="events-heading">Epitech</h4>
+                                        <p>2019-2024: MS, Expert in Information Technologies</p>
+                                        <p>Epitech's unique project-based approach cultivated my ability to tackle real-world challenges independently while fostering collaboration with peers.</p>
+                                        <p>Skills: C/C++, Python, Team working</p>
+                                    </div>
+                                </div>
+                            </dd>
+                            <dd class="pos-left clearfix">
+                                <div class="circ"></div>
+                                <div class="time">2022</div>
+                                <div class="events">
+                                    <div class="pull-left">
+                                        <img src="images/csulb.png" alt="CSULB" class="timeline-logo">
+                                    </div>
+                                    <div class="events-body">
+                                        <h4 class="events-heading">California State University - Long Beach</h4>
+                                        <p>2022: American Language Institute (ALI), Information Technologies</p>
+                                        <p>Immersed in a dynamic learning environment, I acquired a comprehensive mastery of technological concepts, languages, and frameworks, empowering me to architect innovative solutions and confidently navigate the intricate landscape of modern technology.</p>
+                                        <p>Skills: English, Linear Algebra, Data Science, Operating Systems</p>
+                                    </div>
+                                </div>
+                            </dd>
+                            <!--<dt>Mar 2014</dt>-->
+                            <dd class="pos-right clearfix">
+                                <div class="circ"></div>
+                                <div class="time">2023</div>
+                                <div class="events">
+                                    <div class="pull-left">
+                                        <img src="images/berkeley.png" alt="CSULB" class="timeline-logo">
+                                    </div>
+                                    <div class="events-body">
+                                        <h4 class="events-heading">University of California - Berkeley</h4>
+                                        <p>2023: Summer Session</p>
+                                        <p>Attaining a perfect 4.0 GPA at UC Berkeley, this academic journey was characterized by rigorous research, collaborative projects, and a deep exploration of cutting-edge advancements.</p>
+                                        <p>Skills: Cyber security Analysis, Cognitive Science</p>
+                                    </div>
+                                </div>
+                            </dd>
+                            <dd class="pos-left clearfix">
+                                <div class="circ"></div>
+                                <div class="time">202?</div>
+                                <div class="events">
+                                    <div class="pull-left">
+                                        <img src="images/question.png" alt="question" class="timeline-logo">
+                                    </div>
+                                    <div class="events-body">
+                                        <h4 class="events-heading">Future: Ph.D in Artificial Intelligence</h4>
+                                        <p>Embarking on a future Ph.D. journey, with a focus on cognitive science, represents an ambitious pursuit. This endeavor holds the promise of unraveling the enigma of consciousness through the lens of AI, exploring how machines can emulate cognitive processes and potentially even replicate conscious experiences</p>
+                                    </div>
+                                </div>
+                            </dd>
+
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center mt-5">
+            <div class="col-md-6 text-center ftco-animate">
+                <p><a href="static/cv.pdf" download="cv.pdf" class="btn btn-primary py-3 px-3">Download CV</a></p>
+            </div>
+        </div>
+
+    </section>
+
+    <span id="services" class="anchor"></span>
+    <section id="services-section" class="content">
+        <div class="container">
+            <div class="row justify-content-center py-5 mt-5">
+                <div class="col-md-12 heading-section text-center ftco-animate">
+                    <h1 class="big big-2">Services</h1>
+                    <p class="heading" style="padding-bottom: 10px;">Expertise and Solutions</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 text-center d-flex service-animate">
+                    <a href="#services" class="services-1">
+							<span class="icon">
+								<i class="flaticon-web-design"></i>
+							</span>
+                        <div class="desc">
+                            <h3 class="mb-5">Web Development</h3>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4 text-center d-flex service-animate">
+                    <a href="#services" class="services-1">
+							<span class="icon">
+								<i class="flaticon-flasks"></i>
+							</span>
+                        <div class="desc">
+                            <h3 class="mb-5">Software</h3>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4 text-center d-flex service-animate">
+                    <a href="#services" class="services-1">
+							<span class="icon">
+								<i class="flaticon-ux-design"></i>
+							</span>
+                        <div class="desc">
+                            <h3 class="mb-5">AppDev</h3>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4 text-center d-flex service-animate">
+                    <a href="#services" class="services-1">
+							<span class="icon">
+								<i class="flaticon-idea"></i>
+							</span>
+                        <div class="desc">
+                            <h3 class="mb-5">System Dev</h3>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4 text-center d-flex ftco-animate">
+                    <a href="#services" class="services-1">
+							<span class="icon">
+								<i class="flaticon-analysis"></i>
+							</span>
+                        <div class="desc">
+                            <h3 class="mb-5">Cybersecurity testing</h3>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4 text-center d-flex ftco-animate">
+                    <a href="#services" class="services-1">
+							<span class="icon">
+								<i class="flaticon-innovation"></i>
+							</span>
+                        <div class="desc">
+                            <h3 class="mb-5">Data Science</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <span id="skills" class="anchor"></span>
+    <section id="skills-section" class="content">
+        <div class="container">
+            <div class="row justify-content-center pb-5">
+                <div class="col-md-12 heading-section text-center ftco-animate">
+                    <h1 class="big big-2">Skills</h1>
+                    <p class="heading">Core Proficiencies</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 animate-box">
+                    <div class="progress-wrap ftco-animate">
+                        <h3>Java</h3>
+                        <div class="progress">
+                            <div class="progress-bar color-1" role="progressbar" aria-valuenow="90"
+                                 aria-valuemin="0" aria-valuemax="100" style="width:90%">
+                                <span>90%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 animate-box">
+                    <div class="progress-wrap ftco-animate">
+                        <h3>C/C++</h3>
+                        <div class="progress">
+                            <div class="progress-bar color-2" role="progressbar" aria-valuenow="85"
+                                 aria-valuemin="0" aria-valuemax="100" style="width:85%">
+                                <span>85%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 animate-box">
+                    <div class="progress-wrap ftco-animate">
+                        <h3>Python</h3>
+                        <div class="progress">
+                            <div class="progress-bar color-3" role="progressbar" aria-valuenow="95"
+                                 aria-valuemin="0" aria-valuemax="100" style="width:95%">
+                                <span>95%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 animate-box">
+                    <div class="progress-wrap ftco-animate">
+                        <h3>Go</h3>
+                        <div class="progress">
+                            <div class="progress-bar color-4" role="progressbar" aria-valuenow="90"
+                                 aria-valuemin="0" aria-valuemax="100" style="width:70%">
+                                <span>70%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 animate-box">
+                    <div class="progress-wrap ftco-animate">
+                        <h3>JavaScript</h3>
+                        <div class="progress">
+                            <div class="progress-bar color-5" role="progressbar" aria-valuenow="70"
+                                 aria-valuemin="0" aria-valuemax="100" style="width:70%">
+                                <span>70%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 animate-box">
+                    <div class="progress-wrap ftco-animate">
+                        <h3>C#</h3>
+                        <div class="progress">
+                            <div class="progress-bar color-6" role="progressbar" aria-valuenow="80"
+                                 aria-valuemin="0" aria-valuemax="100" style="width:80%">
+                                <span>80%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <span id="projects" class="anchor"></span>
+    <section id="projects-section" class="content">
+        <div class="container">
+            <div class="row justify-content-center pb-5">
+                <div class="col-md-12 heading-section text-center ftco-animate">
+                    <h1 class="big big-2">Projects</h1>
+                    <p class="heading">Showcasing my Commitment to Problem-Solving</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/q82.jpg);">
+                        <div class="overlay"></div>
+                        <div class="text text-center p-4">
+                            <h3><a href="#">Q82 Capital</a></h3>
+                            <span>Crypto Exchange</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/cleverdoc.jpg);">
+                        <div class="overlay"></div>
+                        <div class="text text-center p-4">
+                            <h3><a href="#">Cleverdoc.io</a></h3>
+                            <span>Backend & Machine Learning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-8">
+                    <div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/ataton2.png);">
+                        <div class="overlay"></div>
+                        <div class="text text-center p-4">
+                            <h3><a href="#">Ataton</a></h3>
+                            <span>Artificial Intelligence</span>
+                        </div>
+                    </div>
+
+                    <div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/thalasshome.png);">
+                        <div class="overlay"></div>
+                        <div class="text text-center p-4">
+                            <h3><a href="#">Thalasshome Backend</a></h3>
+                            <span>Full-stack project</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/oss.png);">
+                                <div class="overlay"></div>
+                                <div class="text text-center p-4">
+                                    <h3><a href="#">OS S</a></h3>
+                                    <span>Kernel & Bootloader: Custom made Operating System</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/mbox.png);">
+                                <div class="overlay"></div>
+                                <div class="text text-center p-4">
+                                    <h3><a href="#">Music Box</a></h3>
+                                    <span>Personal Project</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-counter " class="content ftco-counter counter-margin">
+        <div class="container">
+            <div class="row d-md-flex align-items-center">
+                <div class="col-md d-flex justify-content-center counter-wrap">
+                    <div class="block-18">
+                        <div class="text">
+                            <strong class="number">4</strong>
+                            <span>Happy Customers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md d-flex justify-content-center counter-wrap">
+                    <div class="block-18">
+                        <div class="text">
+                            <strong class="number">130</strong>
+                            <span>Complete Personal & Professional Projects</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md d-flex justify-content-center counter-wrap">
+                    <div class="block-18">
+                        <div class="text">
+                            <strong class="number">322941</strong>
+                            <span>Lines of code</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md d-flex justify-content-center counter-wrap">
+                    <div class="block-18">
+                        <div class="text">
+                            <strong class="number">2510</strong>
+                            <span>Commits</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<section class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg.jpg)">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-7 ftco-animate text-center">
+                <h2>I'm <span>Available</span> for freelancing</h2>
+                <p>Contact me to talk about your project !</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<span id="contact" class="anchor"></span>
+<section id="contact-section" class="content contact-section">
+    <div class="container">
+        <div class="row justify-content-center mb-5 pb-3">
+            <div class="col-md-7 heading-section text-center ftco-animate">
+                <h1 class="big big-2">Contact</h1>
+            </div>
+        </div>
+
+        <div class="row d-flex contact-info mb-5">
+
+            <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+                <div class="align-self-stretch box p-4 text-center">
+                    <div class="icon d-flex align-items-center justify-content-center">
+                        <span class="icon-location-arrow"></span>
+                    </div>
+                    <h3 class="mb-4 primary-color">Location</h3>
+                    <p>Lille, France</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+                <div class="align-self-stretch box p-4 text-center">
+                    <a class="no-dec dynamic" href="mailto:hello@mducat.fr">
+                        <div class="icon d-flex align-items-center justify-content-center">
+                            <span class="icon-mail_outline"></span>
+                        </div>
+                        <h3 class="mb-4">Email Address</h3>
+                        <p>hello@mducat.fr</p>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+                <div class="align-self-stretch box p-4 text-center">
+                    <a class="no-dec dynamic" href="https://www.linkedin.com/in/mducat/">
+                        <div class="icon d-flex align-items-center justify-content-center">
+                            <span class="icon-linkedin-square"></span>
+                        </div>
+                        <h3 class="mb-4">Linkedin</h3>
+                        <p>Mathias Ducatillon</p>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+                <div class="align-self-stretch box p-4 text-center">
+                    <a class="no-dec dynamic" href="https://github.com/mducat">
+                        <div class="icon d-flex align-items-center justify-content-center">
+                            <span class="icon-github-square"></span>
+                        </div>
+                        <h3 class="mb-4 primary-color">GitHub</h3>
+                        <p>@mducat</p>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="row no-gutters top-padding-small justify-content-center block-9">
+            <div class="col-md-6 order-md-last d-flex">
+                <form name="contact" action="javascript:void(0);" onsubmit="sendForm()" class="bg-light p-4 p-md-5 contact-form">
+                    <h1 class="big">Send me a message!</h1>
+
+                    <div class="form-group">
+                        <input type="text" name="name" class="form-control" placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="email" class="form-control" placeholder="Your Email (to contact you!)">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="title" class="form-control" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="content" id="contact-msg" cols="30" rows="7" class="form-control" placeholder="Message"></textarea>
+                    </div>
+                    <p id="contact-error"></p>
+                    <div class="form-group">
+                        <input type="submit" value="Send Message" class="btn btn-primary py-3 px-5">
+                    </div>
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="row">
+        <div class="col-md-12">
+            <div class="footer">
+                <div class="container">
+                    <div class="clearfix">
+                        <div class="footer-logo"><a href="#"><img class="logo" src="images/logo.png" />Mathias Ducatillon</a></div>
+                        <dl class="footer-nav">
+
+                            <dt class="nav-title">PORTFOLIO</dt>
+                            <dd class="nav-item"><a href="#resume">Resume</a></dd>
+                            <dd class="nav-item"><a href="#services">Services</a></dd>
+                            <dd class="nav-item"><a href="#skills">Skills</a></dd>
+                            <dd class="nav-item"><a href="#projects">Projects</a></dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="nav-title">SERVICES</dt>
+                            <dd class="nav-item"><a href="#services">Web Development</a></dd>
+                            <dd class="nav-item"><a href="#services">Software</a></dd>
+                            <dd class="nav-item"><a href="#services">AppDev</a></dd>
+                            <dd class="nav-item"><a href="#services">System Dev</a></dd>
+                            <dd class="nav-item"><a href="#services">Cybersecurity testing</a></dd>
+                            <dd class="nav-item"><a href="#services">Data Science</a></dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="nav-title">PROJECTS</dt>
+                            <dd class="nav-item"><a href="#projects">Q82 Capital</a></dd>
+                            <dd class="nav-item"><a href="#projects">Cleverdoc.io</a></dd>
+                            <dd class="nav-item"><a href="#projects">Ataton</a></dd>
+                            <dd class="nav-item"><a href="#projects">OS S</a></dd>
+                            <dd class="nav-item"><a href="#projects">Music Box</a></dd>
+                            <dd class="nav-item"><a href="#projects">Thalasshome Backend</a></dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="nav-title">CONTACT</dt>
+                            <dd class="nav-item"><a href="#about">Basic Info</a></dd>
+                            <dd class="nav-item"><a href="#contact">Conctact Form</a></dd>
+                        </dl>
+                    </div>
+                    <div class="footer-copyright text-center">Copyright &copy; 2023 All rights reserved.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+<script>
+    function saveFileFromMEMFSToDisk(e, a) {
+        var i, o = FS.readFile(e);
+        i = new Blob([o.buffer], {
+            type: "application/octet-binary"
+        }), saveAs(i, a)
+    }
+</script>
+
+<script>
+    var statusElement = document.querySelector("#status")
+    var progressElement = document.querySelector("#progress")
+    var spinnerElement = document.querySelector("#spinner")
+    var Module = {
+        preRun: [],
+        postRun: [],
+        print: function() {
+            var e = document.querySelector("#output");
+            return e && (e.value = ""),
+                function(t) {
+                    arguments.length > 1 && (t = Array.prototype.slice.call(arguments).join(" ")), console.log(t), e && (e.value += t + "\n", e.scrollTop = e.scrollHeight)
+                }
+        }(),
+        printErr: function(e) {
+            arguments.length > 1 && (e = Array.prototype.slice.call(arguments).join(" ")), console.error(e)
+        },
+        canvas: function() {
+            var e = document.querySelector("#canvas");
+            return e.addEventListener("webglcontextlost", (function(e) {
+                alert("WebGL context lost. You will need to reload the page."), e.preventDefault()
+            }), !1), e
+        }(),
+        setStatus: function(e) {
+            if (Module.setStatus.last || (Module.setStatus.last = {
+                time: Date.now(),
+                text: ""
+            }), e !== Module.setStatus.last.text) {
+                var t = e.match(/([^(]+)\((\d+(\.\d+)?)\/(\d+)\)/),
+                    n = Date.now();
+                t && n - Module.setStatus.last.time < 30 ||
+                (Module.setStatus.last.time = n, Module.setStatus.last.text = e, t ? (e = t[1], progressElement.value = 100 * parseInt(t[2]), progressElement.max = 100 * parseInt(t[4]), progressElement.hidden = !0, spinnerElement.hidden = !1) : (progressElement.value = null, progressElement.max = null, progressElement.hidden = !0, e || (spinnerElement.style.display = "none")), statusElement.innerHTML = e)
+            }
+        },
+        totalDependencies: 0,
+        monitorRunDependencies: function(e) {
+            this.totalDependencies = Math.max(this.totalDependencies, e)
+            Module.setStatus(e ? "Preparing... (" + (this.totalDependencies - e) + "/" + this.totalDependencies + ")" : "All downloads complete.")
+        }
+    };
+    Module.setStatus("Downloading...")
+    /*window.onerror = function() {
+       Module.setStatus("Exception thrown, see JavaScript console")
+       spinnerElement.style.display = "none"
+       Module.setStatus = function(e) {
+            e && Module.printErr("[post-exception status] " + e)
+        }
+    }*/
+</script>
+<script src=js/main.js async></script>
+
+<script>
+
+    let app = document.getElementById('auto');
+
+    let typewriter = new Typewriter(app, {
+        loop: true,
+        delay: 75
+    });
+
+    let strings = ['Tech consultant', 'Software engineer', 'Full-stack developer', 'Blockchain engineer', 'Data scientist']
+    let pause = 2500
+
+    for (let str of strings) {
+        typewriter.typeString(str).pauseFor(pause).deleteAll()
+    }
+
+    typewriter.start();
+
+</script>
+
+<script>
+    let items = document.querySelectorAll("section");
+
+    window.addEventListener("scroll", unravel);
+
+    function unravel() {
+        let ptr = window.innerHeight / 5 * 4;
+
+        items.forEach(itm => {
+            let top = itm.getBoundingClientRect().top;
+
+            if (top < ptr)
+                itm.classList.add("show");
+            else
+                itm.classList.remove("show");
+        })
+    }
+
+    ScrollReveal().reveal('section', {
+        distance: '50%',
+        origin: 'bottom',
+        viewFactor: 0.5
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+
+<script>
+    function checkInput(e) {
+        let msg = document.forms["contact"]["content"].value;
+
+        if (msg.length > 2000) {
+            document.getElementById("contact-error").innerText = "Message is " + msg.length + " chars long, max size is 2000 characters!";
+        } else {
+            document.getElementById("contact-error").innerText = "";
+        }
+    }
+
+    document.getElementById("contact-msg").addEventListener("keyup", checkInput)
+    document.getElementById("contact-msg").addEventListener("keydown", checkInput)
+</script>
+
+</body>
+</html>
