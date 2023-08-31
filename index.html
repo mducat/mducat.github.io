@@ -23,6 +23,35 @@
 
 <body>
 
+
+<nav class="navbar navbar-default navbar-fixed-top navbar-inverse">
+    <div class="container-fluid">
+        <!-- Brand and toggle get grouped for better mobile display -->
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target=".navHeaderCollapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand hover-underline-animation" href="#home"> <img src="images/logo.png" alt="Logo" class="logo"></a>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="navbar-collapse collapse in navHeaderCollapse" id="navbar-expand">
+            <ul class="nav navbar-nav navbar-right">
+                <li class="hover-underline-animation hover-active"><a href="#home">Home</a></li>
+                <li class="hover-underline-animation"><a href="#about">About</a></li>
+                <li class="hover-underline-animation"><a href="#resume">Resume</a></li>
+                <li class="hover-underline-animation"><a href="#services">Services</a></li>
+                <li class="hover-underline-animation"><a href="#skills">Skills</a></li>
+                <li class="hover-underline-animation"><a href="#projects">Projects</a></li>
+                <li class="hover-underline-animation"><a href="#contact">Contact</a></li>
+            </ul>
+        </div><!-- /.navbar-collapse -->
+    </div><!-- /.container-fluid -->
+</nav>
+
 <div id="main" class="contain">
 
     <div id=header style="visibility: hidden; height: 0px;">
@@ -31,7 +60,7 @@
         <div class=emscripten><progress hidden id=progress max=100 value=0></progress></div>
     </div>
 
-    <nav class="navbar navbar-fixed-top contain navbar-inverse">
+    <!--<nav class="navbar collapse navbar-collapse navbar-fixed-top contain navbar-inverse">
         <div class="container-fluid">
             <div class="navbar-header">
                 <a class="navbar-brand hover-underline-animation" href="#home"> <img src="images/logo.png" alt="Logo" class="logo"></a>
@@ -46,7 +75,8 @@
                 <li class="hover-underline-animation"><a href="#contact">Contact</a></li>
             </ul>
         </div>
-    </nav>
+    </nav>-->
+
 
     <span id="home" class="anchor"></span>
     <section id="section-home" class="top-padding margin-sm content">
@@ -754,22 +784,6 @@
 </script>
 
 <script>
-    let items = document.querySelectorAll("section");
-
-    window.addEventListener("scroll", unravel);
-
-    function unravel() {
-        let ptr = window.innerHeight / 5 * 4;
-
-        items.forEach(itm => {
-            let top = itm.getBoundingClientRect().top;
-
-            if (top < ptr)
-                itm.classList.add("show");
-            else
-                itm.classList.remove("show");
-        })
-    }
 
     ScrollReveal().reveal('section', {
         distance: '50%',

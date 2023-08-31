@@ -745,10 +745,21 @@ p, span{
     padding-top: 1%;
 }
 
-.contain {
-    padding-right: 20%;
-    padding-left: 20%;
+@media (min-width: 100px) {
+    .contain {
+        padding-right: 4%;
+        padding-left: 4%;
+    }
 }
+
+@media (min-width: 1200px) {
+    .contain {
+        padding-right: 20%;
+        padding-left: 20%;
+    }
+}
+
+
 
 .top-padding {
     padding-top: 10%;
