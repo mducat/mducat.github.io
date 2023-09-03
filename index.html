@@ -64,12 +64,12 @@
     <section id="section-home" class="top-padding down-padding margin-sm content">
 
         <div class="row">
-            <div class="col-sm-6">
+            <div class="col-md-6">
                 <span class="med-text"><span class="primary-color">Hey</span>!</span>
                 <div class="big-text">
                     <p class="max-height">I'm <span class="accent">Mathias Ducatillon</span>, a <span id="auto"></span></p>
                 </div>
-                <div class="big-text absolute-down">
+                <div class="big-text">
                     <a href="#contact" class="btn primary-bg">Hire me</a>
                     <a href="#about" class="btn secondary-bg">Who am I</a>
 
@@ -101,8 +101,10 @@
                 </div>
 
             </div>
-            <div id="anim-container" class="col-sm-6">
-                <canvas class="anim" id="canvas"></canvas>
+            <div class="col-md-6">
+                <div id="anim-container" class="col-sm-6">
+                    <canvas class="anim" id="canvas"></canvas>
+                </div>
             </div>
         </div>
 
@@ -112,10 +114,10 @@
     <section id="about-section" class="content">
 
         <div class="row">
-            <div class="col-sm-6">
+            <div class="col-md-6">
                 <img src="images/photo.jpg" alt="photo" class="main-photo">
             </div>
-            <div class="col-sm-6">
+            <div class="col-md-6">
                 <div class="row justify-content-start pb-3">
                     <div class="col-md-12 heading-section ftco-animate">
                         <h1 class="secondary-color">About me</h1>
@@ -123,7 +125,7 @@
                             <br>
                             <br>
 
-                            What truly sets me apart is my unwavering belief in the power of innovation and collaboration. Whether it's crafting an entire operating system, or delving into the intricacies of the human brain, I pour my energy into not just meeting expectations, but exceeding them.
+                            What sets me apart is my unwavering belief in the power of innovation and collaboration. Whether it's crafting an entire operating system, or delving into the intricacies of the human brain, I pour my energy into not just meeting expectations, but exceeding them.
                             <br>
                             <br>
 
@@ -213,7 +215,7 @@
                                     </div>
                                     <div class="events-body ">
                                         <h4 class="events-heading">Epitech</h4>
-                                        <p>2019-2024: MS, Expert in Information Technologies</p>
+                                        <p class="indent">2019-2024: MS, Expert in Information Technologies</p>
                                         <p>Epitech's unique project-based approach cultivated my ability to tackle real-world challenges independently while fostering collaboration with peers.</p>
                                         <p>Skills: C/C++, Python, Team working</p>
                                     </div>
@@ -228,7 +230,7 @@
                                     </div>
                                     <div class="events-body">
                                         <h4 class="events-heading">California State University - Long Beach</h4>
-                                        <p>2022: American Language Institute (ALI), Information Technologies</p>
+                                        <p class="indent">2022: American Language Institute (ALI), Information Technologies</p>
                                         <p>Immersed in a dynamic learning environment, I acquired a comprehensive mastery of technological concepts, languages, and frameworks, empowering me to architect innovative solutions and confidently navigate the intricate landscape of modern technology.</p>
                                         <p>Skills: English, Linear Algebra, Data Science, Operating Systems</p>
                                     </div>
@@ -244,7 +246,7 @@
                                     </div>
                                     <div class="events-body">
                                         <h4 class="events-heading">University of California - Berkeley</h4>
-                                        <p>2023: Summer Session</p>
+                                        <p class="indent">2023: Summer Session</p>
                                         <p>Attaining a perfect 4.0 GPA at UC Berkeley, this academic journey was characterized by rigorous research, collaborative projects, and a deep exploration of cutting-edge advancements.</p>
                                         <p>Skills: Cyber security Analysis, Cognitive Science</p>
                                     </div>
@@ -289,7 +291,7 @@
             </div>
             <div class="row">
                 <div class="col-md-4 text-center d-flex service-animate">
-                    <a href="#services" class="services-1">
+                    <a href="#" class="services-1">
 							<span class="icon">
 								<i class="flaticon-web-design"></i>
 							</span>
@@ -299,7 +301,7 @@
                     </a>
                 </div>
                 <div class="col-md-4 text-center d-flex service-animate">
-                    <a href="#services" class="services-1">
+                    <a href="#" class="services-1">
 							<span class="icon">
 								<i class="flaticon-flasks"></i>
 							</span>
@@ -309,7 +311,7 @@
                     </a>
                 </div>
                 <div class="col-md-4 text-center d-flex service-animate">
-                    <a href="#services" class="services-1">
+                    <a href="#" class="services-1">
 							<span class="icon">
 								<i class="flaticon-ux-design"></i>
 							</span>
@@ -320,7 +322,7 @@
                 </div>
 
                 <div class="col-md-4 text-center d-flex service-animate">
-                    <a href="#services" class="services-1">
+                    <a href="#" class="services-1">
 							<span class="icon">
 								<i class="flaticon-idea"></i>
 							</span>
@@ -330,7 +332,7 @@
                     </a>
                 </div>
                 <div class="col-md-4 text-center d-flex ftco-animate">
-                    <a href="#services" class="services-1">
+                    <a href="#" class="services-1">
 							<span class="icon">
 								<i class="flaticon-analysis"></i>
 							</span>
@@ -340,7 +342,7 @@
                     </a>
                 </div>
                 <div class="col-md-4 text-center d-flex ftco-animate">
-                    <a href="#services" class="services-1">
+                    <a href="#" class="services-1">
 							<span class="icon">
 								<i class="flaticon-innovation"></i>
 							</span>
@@ -570,11 +572,13 @@
 
             <div class="col-md-6 col-lg-3 d-flex ftco-animate">
                 <div class="align-self-stretch box p-4 text-center">
-                    <div class="icon d-flex align-items-center justify-content-center">
-                        <span class="icon-location-arrow"></span>
-                    </div>
-                    <h3 class="mb-4 primary-color">Location</h3>
-                    <p>Lille, France</p>
+                    <a class="no-dec dynamic" href="https://www.google.fr/maps/place/Lille/">
+                        <div class="icon d-flex align-items-center justify-content-center">
+                            <span class="icon-location-arrow"></span>
+                        </div>
+                        <h3 class="mb-4 primary-color">Location</h3>
+                        <p>Lille, France</p>
+                    </a>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3 d-flex ftco-animate">
@@ -774,7 +778,7 @@
 <script>
 
     let viewFactor = window.innerWidth < 800 ? 0 : 0.5;
-    let origin = window.innerWidth < 800 ? 'right' : 'bottom';
+    let origin = window.innerWidth < 800 ? 'left' : 'bottom';
 
     ScrollReveal().reveal('section', {
         distance: '50%',
