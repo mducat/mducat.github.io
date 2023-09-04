@@ -97,18 +97,19 @@ section,
     top:0;
     padding:20px 0;
     margin:0;
+    z-index:-1;
 }
 .timeline dl:before {
+    z-index:-1;
     position:absolute;
     top:0;
     bottom:0;
     left:50%;
-    z-index:100;
-    width:2px;
     margin-left:-1px;
     content:'';
     background-color:#ccd1d9;
 }
+
 .timeline dl dt {
     position:relative;
     top:30px;
@@ -130,46 +131,95 @@ section,
 }
 .timeline dl dd .circ{
     position:absolute;
-    top:40px;
     left:50%;
     z-index:200;
-    width:22px;
     height:22px;
     margin-left:-11px;
     background-color: var(--primary);
-    border:4px solid var(--secondary);
     border-radius:50%;
     -webkit-border-radius:50%;
     -moz-border-radius:50%;
 }
+
+@media (min-width: 768px) {
+    .timeline dl:before {
+        width:2px;
+    }
+}
+
+@media (min-width: 768px) {
+    .timeline dl dd .circ {
+        top:40px;
+        width:22px;
+        border:4px solid var(--secondary);
+    }
+}
+
+@media (max-width: 768px) {
+    .timeline dl dd .circ {
+        top:29px;
+    }
+}
+
 .timeline dl dd .time{
     position:absolute;
     top:31px;
     left:50%;
-    display:inline-block;
     width:100px;
     padding:10px 20px;
     color:var(--accent);
 }
+@media (min-width: 768px) {
+    .timeline dl dd .time {
+        top:40px;
+        display:inline-block;
+    }
+}
+
+@media (max-width: 768px) {
+    .timeline dl dd .time {
+        display:none;
+    }
+}
+
 .timeline dl dd .events{
     position:relative;
-    width:47%;
     padding:10px 10px 0;
-    margin-top:31px;
+    z-index: 1;
     background-color: rgba(255, 255, 255, 0.1);
     border-radius:4px;
     -webkit-border-radius:4px;
     -moz-border-radius:4px;
 }
+@media (min-width: 768px) {
+    .timeline dl dd .events {
+        width: 47%;
+        margin-top:31px;
+    }
+}
+
+@media (max-width: 768px) {
+    .timeline dl dd .events {
+        margin-bottom: 30px;
+    }
+}
+
 .timeline dl dd .events:before{
     position:absolute;
     top:12px;
     width:0;
     height:0;
     content:'';
-    border-style:solid;
     border-width:6px;
 }
+
+@media (min-width: 768px) {
+    .timeline dl dd .events:before {
+        border-style:solid;
+    }
+}
+
+
 .timeline dl dd .events .events-object{
     margin-right:10px
 }
@@ -202,7 +252,7 @@ section,
     right:-12px;
     border-color:transparent transparent transparent var(--secondary);
 }
-@media screen and (max-width:767px){
+/*@media screen and (min-width:767px){
     .timeline dl:before{
         left:60px
     }
@@ -224,7 +274,7 @@ section,
         float:right;
         width:84%
     }
-}
+}*/
 
 
 .progress {
@@ -951,7 +1001,7 @@ p, span{
     }
 }
 
-@media (min-width: 800px) {
+@media (min-width: 768px) {
     .top-padding {
         padding-top: 10%;
     }
