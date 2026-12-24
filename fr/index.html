@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mathias Ducatillon</title>
+  <meta name="description" content="Mathias Ducatillon, ingénieur entre IA et neurosciences. Je construis des réseaux de neurones à spikes qui apprennent, planifient et agissent, et je cherche une thèse.">
+  <link rel="canonical" href="https://mducat.fr/fr/">
+  <link rel="alternate" hreflang="en" href="https://mducat.fr/">
+  <link rel="alternate" hreflang="fr" href="https://mducat.fr/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://mducat.fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mathias Ducatillon">
+  <meta property="og:description" content="Mathias Ducatillon, ingénieur entre IA et neurosciences. Je construis des réseaux de neurones à spikes qui apprennent, planifient et agissent, et je cherche une thèse.">
+  <meta property="og:url" content="https://mducat.fr/fr/">
+  <meta property="og:image" content="https://mducat.fr/images/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../images/favicon.ico">
+  <link rel="preload" href="../fonts/newsreader/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/instrument-sans/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/site.css">
+  <script src="../js/recording.js" defer></script>
+  <script src="../js/site.js" defer></script>
+  <noscript><style>.recording { display: none; }</style></noscript>
+</head>
+<body>
+
+<div class="top">
+  <img class="portrait" src="../images/photo.jpg" width="650" height="730" alt="Mathias Ducatillon">
+  <header class="bar">
+    <nav class="nav">
+      <a href="#research">Recherche</a>
+      <a href="#projects">Projets</a>
+      <a href="#path">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="langs">
+      <a href="../" lang="en" hreflang="en" aria-label="English">EN</a>
+      <a href="./" lang="fr" hreflang="fr" aria-label="Français" aria-current="page">FR</a>
+    </div>
+  </header>
+  <div class="hero">
+    <h1>Je construis des réseaux de neurones à spikes qui apprennent à trouver leur chemin.</h1>
+    <p>Je suis Mathias Ducatillon, ingénieur entre IA et neurosciences, à Lille. J’ai développé des systèmes de facturation chez OVH et des modèles de détection de maladies chez Cleverdoc, puis étudié la santé mentale numérique à l’ESPCI et travaillé sur des données d’IRMf à l’Inserm. Je cherche une thèse.</p>
+  </div>
+</div>
+
+<main>
+
+<!-- The recording, replayed by js/site.js -->
+<section class="recording" id="research" aria-label="Enregistrement d’un agent à l’œuvre">
+  <div class="map">
+    <svg viewBox="-32 0 372 320" font-size="16" role="img" aria-label="Carte des cinq lieux, avec l’agent">
+      <path class="road" style="stroke-width:3" d="M220 160L220 272M220 48L220 160M70 272L220 272M70 160L70 272M70 160L220 160"/>
+      <rect class="box" data-rec="store-1" x="190" y="18" width="60" height="60"/><text x="261" y="53">réserve 1</text>
+      <rect class="box" data-rec="store-2" x="190" y="130" width="60" height="60"/><text x="261" y="165">réserve 2</text>
+      <rect class="box" data-rec="store-0" x="190" y="242" width="60" height="60"/><text x="261" y="277">réserve 0</text>
+      <circle class="box" cx="70" cy="272" r="31"/><text x="29" y="277" text-anchor="end">clé a</text>
+      <circle class="box" cx="70" cy="160" r="31"/><text x="29" y="165" text-anchor="end">clé b</text>
+      <path class="ink" style="stroke-width:4" data-rec="key-a" transform="translate(70 272)" d="M-16 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M-2 0H17M10 0V8M16 0V7"/>
+      <path class="ink" style="stroke-width:4" data-rec="key-b" transform="translate(70 160)" d="M-16 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M-2 0H17M10 0V8M16 0V7"/>
+      <g data-rec="agent" transform="translate(220 48)"><circle class="blue" r="17"/><circle fill="#fff" cx="-6" cy="-3" r="3"/><circle fill="#fff" cx="6" cy="-3" r="3"/></g>
+    </svg>
+  </div>
+  <figure class="tape">
+    <div class="now">
+      <span class="clock" data-rec="clock">118 s</span>
+      <p class="event" data-rec="event">Il planifie un chemin vers la clé a.</p>
+    </div>
+    <div class="spans">
+      <span class="wide" style="left:0.23%;width:8.10%">Guidé</span>
+      <span style="left:12.92%;width:57.53%">Premier besoin</span>
+      <span style="left:73.73%;width:13.12%">Deuxième</span>
+      <span class="wide" style="left:87.28%;width:12.72%">Troisième</span>
+    </div>
+    <div class="strip" data-rec="strip">
+      <canvas data-rec="future" aria-hidden="true"></canvas>
+      <canvas data-rec="past" aria-hidden="true"></canvas>
+      <div class="playhead" data-rec="playhead"></div>
+    </div>
+    <div class="controls">
+      <button type="button" data-rec="toggle">Lecture</button>
+      <label for="time">Temps</label>
+      <input id="time" data-rec="range" type="range" min="0" max="300" step="0.5" value="118">
+    </div>
+    <figcaption class="caption">Activité réelle de l’expérience L129. Chaque ligne est une population de neurones, chaque trait un moment où elle décharge : 84 des 14 694 du réseau, triées selon leur entrée en jeu. Faites glisser pour vous déplacer dans le temps.</figcaption>
+  </figure>
+</section>
+
+<div class="paper">
+
+<section class="question three">
+  <h2>Des neurones <span style="white-space:nowrap">peuvent-ils</span> retenir des faits, raisonner dessus et agir en conséquence ?</h2>
+  <div>
+    <p>Ma recherche sur le raisonnement par neurones à spikes assemble des réseaux de quelques centaines de milliers de neurones à partir de petits circuits qu’un cerveau pourrait contenir : portes, bascules, compétitions. Je teste chaque capacité en retirant la pièce censée la porter.</p>
+    <p>Dans l’enregistrement ci-dessus, un agent de 300 564 neurones est guidé une fois à travers cinq lieux, aller et retour. Puis un besoin apparaît, et ce qui le comblerait est enfermé dans une réserve. Personne ne dit à l’agent ce que font ses six effecteurs, ni quelle clé ouvre quelle réserve.</p>
+    <p>Pour planifier, il laisse une vague d’activité se propager depuis le lieu à atteindre. Quand la vague rejoint l’endroit où il se trouve, chaque lieu du trajet indique le suivant, et il avance pas à pas.</p>
+  </div>
+  <aside class="notes">
+    <p><a href="../l129.html">Explorer cet essai</a><br>Tout le circuit, population par population, et sa relecture. Ce monde a servi aux réglages ; les comptes plus bas viennent de douze autres.</p>
+    <p><a href="https://github.com/mducat/Proto/blob/main/docs/synthesis.md">Où en est le projet</a><br>La question, les résultats, les limites et ce qu’une thèse reprendrait (en anglais).</p>
+    <p><a href="https://github.com/mducat/Proto/blob/main/docs/essay_v0.0.3.md">L’essai de départ</a><br>Une architecture construite autour d’un espace de travail d’états cohérents (en anglais).</p>
+  </aside>
+</section>
+
+<figure class="plan">
+  <div class="steps">
+    <div>
+      <svg viewBox="10 4 180 212" aria-hidden="true">
+        <path class="road" d="M150 110L150 190M150 30L150 110M50 190L150 190M50 110L50 190M50 110L150 110"/>
+        <rect class="box" x="133" y="173" width="34" height="34"/>
+        <rect class="box" x="133" y="93" width="34" height="34"/>
+        <rect class="box" x="133" y="13" width="34" height="34"/>
+        <circle class="full" cx="50" cy="190" r="18"/>
+        <circle class="box" cx="50" cy="110" r="18"/>
+        <circle class="agent" cx="150" cy="30" r="9"/>
+      </svg>
+      <p>Le lieu voulu, la clé a, s’allume.</p>
+    </div>
+    <div>
+      <svg viewBox="10 4 180 212" aria-hidden="true">
+        <path class="road" d="M150 110L150 190M150 30L150 110M50 190L150 190M50 110L50 190M50 110L150 110"/>
+        <rect class="full" x="133" y="173" width="34" height="34"/>
+        <rect class="box" x="133" y="93" width="34" height="34"/>
+        <rect class="box" x="133" y="13" width="34" height="34"/>
+        <circle class="full" cx="50" cy="190" r="18"/>
+        <circle class="full" cx="50" cy="110" r="18"/>
+        <path class="blue" d="M43 140L50 158L57 140zM110 197L92 190L110 183z"/>
+        <circle class="agent" cx="150" cy="30" r="9"/>
+      </svg>
+      <p>Ses voisins s’allument et pointent vers lui.</p>
+    </div>
+    <div class="third">
+      <svg viewBox="10 4 180 212" aria-hidden="true">
+        <path class="road" d="M150 110L150 190M150 30L150 110M50 190L150 190M50 110L50 190M50 110L150 110"/>
+        <rect class="full" x="133" y="173" width="34" height="34"/>
+        <rect class="full" x="133" y="93" width="34" height="34"/>
+        <rect class="box" x="133" y="13" width="34" height="34"/>
+        <circle class="full" cx="50" cy="190" r="18"/>
+        <circle class="full" cx="50" cy="110" r="18"/>
+        <path class="blue" d="M43 140L50 158L57 140zM110 197L92 190L110 183zM110 117L92 110L110 103z"/>
+        <circle class="agent" cx="150" cy="30" r="9"/>
+      </svg>
+      <p>La vague avance d’un lieu.</p>
+    </div>
+    <div>
+      <svg viewBox="10 4 180 212" aria-hidden="true">
+        <path class="road" d="M150 110L150 190M150 30L150 110M50 190L150 190M50 110L50 190M50 110L150 110"/>
+        <rect class="full" x="133" y="173" width="34" height="34"/>
+        <rect class="full" x="133" y="93" width="34" height="34"/>
+        <rect class="full" x="133" y="13" width="34" height="34"/>
+        <circle class="full" cx="50" cy="190" r="18"/>
+        <circle class="full" cx="50" cy="110" r="18"/>
+        <path class="blue" d="M43 140L50 158L57 140zM110 197L92 190L110 183zM110 117L92 110L110 103zM143 60L150 78L157 60z"/>
+        <circle class="agent" cx="150" cy="30" r="9"/>
+      </svg>
+      <p>La vague atteint l’agent, en bleu. Le chemin est connu.</p>
+    </div>
+    <div>
+      <svg viewBox="10 4 180 212" aria-hidden="true">
+        <path class="road" d="M150 110L150 190M150 30L150 110M50 190L150 190M50 110L50 190M50 110L150 110"/>
+        <path class="walk" d="M150 30L150 110M150 110L50 110M50 110L50 190"/>
+        <rect class="box" x="133" y="173" width="34" height="34"/>
+        <rect class="box" x="133" y="93" width="34" height="34"/>
+        <rect class="box" x="133" y="13" width="34" height="34"/>
+        <circle class="box" cx="50" cy="190" r="18"/>
+        <circle class="box" cx="50" cy="110" r="18"/>
+        <circle class="agent" cx="50" cy="190" r="9"/>
+      </svg>
+      <p>L’agent le parcourt, un pas à la fois.</p>
+    </div>
+  </div>
+  <figcaption class="caption">Le plan que l’agent établit à 118 secondes. Les carrés sont des réserves, les ronds des clés. La figure omet les pas perdus à découvrir ce que font ses effecteurs.</figcaption>
+</figure>
+
+<!-- L129 over its twelve report seeds (100 to 111): one column a world, one square a need -->
+<section class="results">
+  <div>
+    <h3>Avec le plan, 49 besoins comblés sur 72</h3>
+    <svg width="0" height="0" style="position:absolute;width:0" aria-hidden="true"><defs>
+      <rect id="met" class="met" width="16" height="16" stroke-width="1.5"/>
+      <rect id="missed" class="missed" width="16" height="16" stroke-width="1.5"/>
+    </defs></svg>
+    <svg class="needs" viewBox="0 0 262 129" aria-hidden="true">
+      <g transform="translate(1.5 1.5)"><use href="#met"/><use href="#met" y="22"/><use href="#met" y="44"/><use href="#met" y="66"/><use href="#met" y="88"/><use href="#met" y="110"/></g>
+      <g transform="translate(23.5 1.5)"><use href="#met"/><use href="#met" y="22"/><use href="#met" y="44"/><use href="#met" y="66"/><use href="#met" y="88"/><use href="#met" y="110"/></g>
+      <g transform="translate(45.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/><use href="#missed" y="44"/><use href="#missed" y="66"/><use href="#missed" y="88"/><use href="#missed" y="110"/></g>
+      <g transform="translate(67.5 1.5)"><use href="#met"/><use href="#met" y="22"/><use href="#missed" y="44"/><use href="#met" y="66"/><use href="#met" y="88"/><use href="#met" y="110"/></g>
+      <g transform="translate(89.5 1.5)"><use href="#missed"/><use href="#met" y="22"/><use href="#met" y="44"/><use href="#met" y="66"/><use href="#met" y="88"/><use href="#met" y="110"/></g>
+      <g transform="translate(111.5 1.5)"><use href="#met"/><use href="#met" y="22"/><use href="#met" y="44"/><use href="#met" y="66"/><use href="#met" y="88"/><use href="#met" y="110"/></g>
+      <g transform="translate(133.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/><use href="#missed" y="44"/><use href="#missed" y="66"/><use href="#missed" y="88"/><use href="#missed" y="110"/></g>
+      <g transform="translate(155.5 1.5)"><use href="#missed"/><use href="#met" y="22"/><use href="#missed" y="44"/><use href="#missed" y="66"/><use href="#missed" y="88"/><use href="#missed" y="110"/></g>
+      <g transform="translate(177.5 1.5)"><use href="#missed"/><use href="#met" y="22"/><use href="#missed" y="44"/><use href="#met" y="66"/><use href="#met" y="88"/><use href="#missed" y="110"/></g>
+      <g transform="translate(199.5 1.5)"><use href="#met"/><use href="#met" y="22"/><use href="#met" y="44"/><use href="#met" y="66"/><use href="#met" y="88"/><use href="#met" y="110"/></g>
+      <g transform="translate(221.5 1.5)"><use href="#met"/><use href="#met" y="22"/><use href="#missed" y="44"/><use href="#met" y="66"/><use href="#met" y="88"/><use href="#met" y="110"/></g>
+      <g transform="translate(243.5 1.5)"><use href="#met"/><use href="#met" y="22"/><use href="#met" y="44"/><use href="#met" y="66"/><use href="#met" y="88"/><use href="#met" y="110"/></g>
+    </svg>
+    <p class="caption">Une colonne pour chacun des douze mondes, un carré par besoin dans l’ordre, bleu s’il est comblé.</p>
+  </div>
+  <div>
+    <h3>Sans la trace du plan, aucun sur 24</h3>
+    <svg class="needs" viewBox="0 0 262 41" aria-hidden="true">
+      <g transform="translate(1.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(23.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(45.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(67.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(89.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(111.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(133.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(155.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(177.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(199.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(221.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+      <g transform="translate(243.5 1.5)"><use href="#missed"/><use href="#missed" y="22"/></g>
+    </svg>
+    <p class="caption">Les douze mêmes mondes, deux besoins chacun. La vague se propage mais ne laisse rien à suivre.</p>
+  </div>
+  <div>
+    <h3>Passé le premier besoin, il va quatre fois plus vite</h3>
+    <div class="times">
+      <p>Premier besoin <b>158 s</b></p>
+      <div class="length"></div>
+      <p>Besoins suivants <b class="later">36 s</b></p>
+      <div class="length later" style="width:22.8%"></div>
+    </div>
+    <p class="caption">Temps simulé médian, sur les besoins comblés. La première fois, il doit découvrir ce que font ses effecteurs.</p>
+  </div>
+</section>
+
+<section class="two">
+  <h2>Ce que ces réseaux savent faire d’autre</h2>
+  <div class="also">
+    <div>
+      <h3><a href="https://github.com/mducat/Proto/blob/main/docs/experiments/lif/10_questions/l75_lif_integrated.md">Il répond à des questions</a></h3>
+      <p>Des faits sont montrés une seule fois. Aux questions qui en enchaînent jusqu’à trois, le réseau répond juste 420 fois sur 440.</p>
+    </div>
+    <div>
+      <h3><a href="../l84.html">Il tire une règle de ce qu’il voit</a></h3>
+      <p>Après avoir ouvert deux portes par essais, il écrit lui-même la règle : une clé ouvre une porte. Il ouvre alors une troisième porte en un minimum d’essais dans 85 % des cas, et jamais quand son œil est coupé.</p>
+    </div>
+    <div>
+      <h3><a href="https://github.com/mducat/Proto/blob/main/docs/experiments/lif/14_communication/l104_lif_signs_agreed.md">Deux d’entre eux s’accordent sur des mots</a></h3>
+      <p>Sans aucun sens donné d’avance, deux réseaux s’accordent sur des signes pour cinq objets, par leurs seules réussites communes : 84 % de réponses justes à la fin, 15 % si l’on coupe le canal entre eux.</p>
+    </div>
+  </div>
+</section>
+
+<section class="two" id="projects">
+  <h2>Ce que j’ai construit</h2>
+  <div class="projects">
+    <article class="project">
+      <svg viewBox="0 0 300 170" font-size="14" aria-hidden="true">
+        <path class="ink" d="M57 122H122M174 122H250M57 40H118M148 67V92M139 93H157M121 31V49"/>
+        <path d="M0 -6L11 0L0 6z" transform="translate(112 122)"/><path d="M0 -6L11 0L0 6z" transform="translate(244 122)"/>
+        <circle class="box" cx="32" cy="122" r="25"/><g class="blue"><circle cx="32" cy="122" r="3.6"/><circle cx="21" cy="116" r="3.6"/><circle cx="43" cy="116" r="3.6"/><circle cx="21" cy="129" r="3.6"/><circle cx="43" cy="129" r="3.6"/><circle cx="32" cy="109" r="3.6"/><circle cx="32" cy="135" r="3.6"/></g>
+        <circle class="box" cx="148" cy="122" r="25"/><g class="blue"><circle cx="148" cy="122" r="3.6"/><circle cx="137" cy="116" r="3.6"/><circle cx="159" cy="116" r="3.6"/><circle cx="137" cy="129" r="3.6"/><circle cx="159" cy="129" r="3.6"/><circle cx="148" cy="109" r="3.6"/><circle cx="148" cy="135" r="3.6"/></g>
+        <circle class="box" cx="32" cy="40" r="25"/><g class="blue"><circle cx="32" cy="40" r="3.6"/><circle cx="21" cy="34" r="3.6"/><circle cx="43" cy="34" r="3.6"/><circle cx="21" cy="47" r="3.6"/><circle cx="43" cy="47" r="3.6"/><circle cx="32" cy="27" r="3.6"/><circle cx="32" cy="53" r="3.6"/></g>
+        <circle class="box" cx="148" cy="40" r="25"/><g class="grey"><circle cx="148" cy="40" r="3.6"/><circle cx="137" cy="34" r="3.6"/><circle cx="159" cy="34" r="3.6"/><circle cx="137" cy="47" r="3.6"/><circle cx="159" cy="47" r="3.6"/><circle cx="148" cy="27" r="3.6"/><circle cx="148" cy="53" r="3.6"/></g>
+        <text x="184" y="45" fill="#444">porte ouverte</text>
+      </svg>
+      <h3><a href="https://github.com/mducat/Proto"><span lang="en">Spiking reasoning research</span></a></h3>
+      <p>Le code de ma recherche : plus de 150 expériences, la plupart sur des réseaux à spikes, un petit langage pour écrire les circuits en texte et un simulateur qui les fait tourner sur GPU.</p>
+      <p class="tech">Python, Brian2, CuPy</p>
+    </article>
+    <article class="project">
+      <svg viewBox="0 0 300 170" font-size="14" aria-hidden="true">
+        <path class="ink" d="M56 116L141 78M150 116V84M150 60V42"/>
+        <path d="M0 -6L11 0L0 6z" transform="translate(150 53) rotate(-90)"/>
+        <circle class="blue" cx="150" cy="72" r="11"/>
+        <path class="ink" stroke-dasharray="5 4" d="M204 72H166"/><path class="ink" style="stroke-width:2.5" d="M165 63L175 81M175 63L165 81"/>
+        <rect class="full" x="98" y="10" width="104" height="30"/><text x="150" y="30" text-anchor="middle" fill="#fff">thèse</text>
+        <rect class="box" x="4" y="116" width="96" height="30"/><text x="52" y="136" text-anchor="middle">preuve</text>
+        <rect class="box" x="108" y="116" width="84" height="30"/><text x="150" y="136" text-anchor="middle">prémisse</text>
+        <rect class="box" x="204" y="57" width="92" height="30"/><text x="250" y="77" text-anchor="middle">objection</text>
+      </svg>
+      <h3><a href="https://github.com/mducat/Elenchi">Elenchi</a></h3>
+      <p>Un réseau social pour bien argumenter. Chaque débat devient un graphe de thèses, de preuves, d’inférences et d’objections que l’on peut parcourir et réviser, pour ramener la discussion au fond.</p>
+      <p class="tech">Go, SvelteKit, PostgreSQL</p>
+    </article>
+    <article class="project">
+      <svg viewBox="0 0 300 170" font-size="14" aria-hidden="true">
+        <polygon class="blue" points="104,85 168,85 136,29"/><polygon fill="#c9d3f7" points="104,85 168,85 136,141"/>
+        <path class="ink" style="stroke-width:1.5" d="M40 85L104 85M40 85L72 29M40 85L72 141M104 85L168 85M104 85L136 29M104 85L136 141M168 85L232 85M168 85L200 29M168 85L200 141M72 29L136 29M72 29L104 85M136 29L200 29M136 29L168 85M200 29L232 85M72 141L136 141M72 141L104 85M136 141L200 141M136 141L168 85M200 141L232 85"/>
+        <circle cx="40" cy="85" r="17" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="40" y="90" text-anchor="middle">Fa</text>
+        <circle cx="104" cy="85" r="17" fill="#0b3bd6" stroke="#fff" stroke-width="1.5"/><text x="104" y="90" text-anchor="middle" fill="#fff">Do</text>
+        <circle cx="168" cy="85" r="17" fill="#0b3bd6" stroke="#fff" stroke-width="1.5"/><text x="168" y="90" text-anchor="middle" fill="#fff">Sol</text>
+        <circle cx="232" cy="85" r="17" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="232" y="90" text-anchor="middle">Ré</text>
+        <circle cx="72" cy="29" r="17" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="72" y="34" text-anchor="middle">La</text>
+        <circle cx="136" cy="29" r="17" fill="#0b3bd6" stroke="#fff" stroke-width="1.5"/><text x="136" y="34" text-anchor="middle" fill="#fff">Mi</text>
+        <circle cx="200" cy="29" r="17" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="200" y="34" text-anchor="middle">Si</text>
+        <circle cx="72" cy="141" r="17" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="72" y="146" text-anchor="middle">La♭</text>
+        <circle cx="136" cy="141" r="17" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="136" y="146" text-anchor="middle">Mi♭</text>
+        <circle cx="200" cy="141" r="17" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="200" y="146" text-anchor="middle">Si♭</text>
+      </svg>
+      <h3><a href="https://github.com/mducat/mbox2">Music Box 2</a></h3>
+      <p>Une aide à la composition en cours de développement, centrée sur la théorie musicale et sa géométrie : cercle des quintes, Tonnetz, polygones d’accords. Un plugin VST3 et une application autonome, pensés pour FL Studio.</p>
+      <p class="tech">C++, JUCE</p>
+    </article>
+    <article class="project">
+      <svg viewBox="0 0 300 170" font-size="14" aria-hidden="true">
+        <rect class="box" x="20" y="10" width="190" height="112"/><rect x="20" y="10" width="190" height="20"/><rect fill="#fff" x="194" y="16" width="8" height="8"/>
+        <path fill="none" stroke="#bbb" stroke-width="5" d="M36 48H112M36 62H150M52 76H128M52 90H92"/>
+        <rect class="box" x="104" y="64" width="180" height="96"/><rect class="blue" x="104" y="64" width="180" height="20"/><rect fill="#fff" x="268" y="70" width="8" height="8"/>
+        <path class="ink" style="stroke-width:2.5" d="M118 100l9 7l-9 7"/><path class="ink" style="stroke-width:4" d="M136 107H196M118 129H232"/><rect class="blue" x="118" y="141" width="9" height="12"/>
+      </svg>
+      <h3><a href="https://github.com/mducat/OS_S">OS S</a></h3>
+      <p>Un système d’exploitation de type Unix écrit de zéro, avec son bootloader UEFI, son gestionnaire de fenêtres et son compilateur pour l’assembleur et un langage proche du C.</p>
+      <p class="tech">C, ASM</p>
+    </article>
+  </div>
+</section>
+
+<section class="two" id="path">
+  <div>
+    <h2>Parcours</h2>
+    <p class="cv"><a href="../static/cv.pdf">Télécharger le CV</a> (PDF)</p>
+  </div>
+  <div>
+    <div class="period">
+      <div><span class="date-phone">fév. à juin 2026</span><h3>Inserm, CHU Lille</h3><i>Apprentissage automatique sur des données d’IRMf, sur le traitement de la familiarité</i></div>
+      <div class="line"><div class="spikes latest" style="left:92.7%;width:5.9%;--every:5px"></div><span class="date" style="right:1.4%">fév. à juin 2026</span></div>
+    </div>
+    <div class="period">
+      <div><span class="date-phone">2025 à 2026</span><h3>ESPCI Paris</h3><i>Master en santé mentale numérique</i></div>
+      <div class="line"><div class="spikes" style="left:86.9%;width:11.7%;--every:7px"></div><span class="date" style="right:1.4%">2025 à 2026</span></div>
+    </div>
+    <div class="period">
+      <div><span class="date-phone">fév. 2024 à août 2025</span><h3>OVH</h3><i>Consultant back-end, facturation à grande échelle</i></div>
+      <div class="line"><div class="spikes" style="left:64.5%;width:22.4%;--every:4px"></div><span class="date" style="right:13.1%">fév. 2024 à août 2025</span></div>
+    </div>
+    <div class="period">
+      <div><span class="date-phone">été 2023</span><h3>UC Berkeley</h3><i>Session d’été en sciences cognitives et sécurité</i></div>
+      <div class="line"><div class="spikes" style="left:55.2%;width:3.5%;--every:6px"></div><span class="date" style="left:55.2%">été 2023</span></div>
+    </div>
+    <div class="period">
+      <div><span class="date-phone">2022 à 2023</span><h3>CSU Long Beach</h3><i>Semestre à l’étranger</i></div>
+      <div class="line"><div class="spikes" style="left:45.8%;width:9.4%;--every:8px"></div><span class="date" style="left:45.8%">2022 à 2023</span></div>
+    </div>
+    <div class="period">
+      <div><span class="date-phone">2021 à 2022</span><h3>Cleverdoc</h3><i>Data scientist, modèles de détection de maladies</i></div>
+      <div class="line"><div class="spikes" style="left:24.6%;width:20.0%;--every:5px"></div><span class="date" style="left:24.6%">2021 à 2022</span></div>
+    </div>
+    <div class="period">
+      <div><span class="date-phone">juil. à déc. 2020</span><h3>Cleverdoc</h3><i>Développeur back-end</i></div>
+      <div class="line"><div class="spikes" style="left:14.1%;width:7.0%;--every:7px"></div><span class="date" style="left:14.1%">juil. à déc. 2020</span></div>
+    </div>
+    <div class="period">
+      <div><span class="date-phone">2019 à 2024</span><h3>Epitech</h3><i>Master en technologies de l’information</i></div>
+      <div class="line"><div class="spikes" style="left:2.4%;width:62.1%;--every:9px"></div><span class="date" style="left:2.4%">2019 à 2024</span></div>
+    </div>
+    <div class="period years" aria-hidden="true">
+      <div></div>
+      <div class="line"><span style="left:7.0%">2020</span><span style="left:21.1%">2021</span><span style="left:35.2%">2022</span><span style="left:49.3%">2023</span><span style="left:63.4%">2024</span><span style="left:77.5%">2025</span><span style="left:91.5%">2026</span></div>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="contact" id="contact">
+  <div>
+    <p>Je cherche une thèse sur la façon dont des réseaux de neurones se souviennent, planifient et agissent. Si votre laboratoire travaille sur un sujet proche, <span style="white-space:nowrap">écrivez-moi</span>.</p>
+    <a class="mail" href="mailto:contact@mducat.fr">contact@mducat.fr</a>
+  </div>
+  <div class="links">
+    <a href="https://github.com/mducat">GitHub</a>
+    <a href="https://www.linkedin.com/in/mducat/">LinkedIn</a>
+    <a href="../static/cv.pdf">CV</a>
+    <span>Lille, France</span>
+  </div>
+</footer>
+
+</body>
+</html>
